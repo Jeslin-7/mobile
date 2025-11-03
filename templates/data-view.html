@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <title>Details of phone</title>
+</head>
+<body>
+    <img src="{{data.image.url}}" alt="" class="one">
+    <p>title:{{data.title }}</p>
+    <p>description :{{data.description }}</p>
+    <a href="/data">back to data</a>
+</body>
+</html>
